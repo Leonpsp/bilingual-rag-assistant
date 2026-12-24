@@ -1,0 +1,116 @@
+[
+  {
+    "query": "What is Python?",
+    "lang": "en",
+    "expected_file": "python",
+    "expected_page": null,
+    "hit": true,
+    "expanded": {
+      "en": "What is Python?",
+      "fa": "پایتون چیست؟"
+    },
+    "top_sources": [
+      "Mastering_FastAPI_with_Python.pdf#p136",
+      "fastapi_tutorial.pdf#p17",
+      "fastapi_tutorial.pdf#p21",
+      "fastapi_tutorial.pdf#p42",
+      "ebook10565[www.takbook.com].pdf#p12",
+      "ebook10565[www.takbook.com].pdf#p14"
+    ]
+  },
+  {
+    "query": "What are Python lists?",
+    "lang": "en",
+    "expected_file": "python",
+    "expected_page": null,
+    "hit": true,
+    "expanded": {
+      "en": "What are Python lists?",
+      "fa": "لیست‌های پایتون چیستند؟"
+    },
+    "top_sources": [
+      "ebook10609[www.takbook.com].pdf#p4",
+      "ebook10781[www.takbook.com].pdf#p19",
+      "ebook10565[www.takbook.com].pdf#p1",
+      "ebook10565[www.takbook.com].pdf#p10",
+      "fastapi_tutorial.pdf#p20",
+      "Mastering_FastAPI_with_Python.pdf#p136"
+    ]
+  },
+  {
+    "query": "How do you define a function in Python?",
+    "lang": "en",
+    "expected_file": "python",
+    "expected_page": null,
+    "hit": true,
+    "expanded": {
+      "en": "Python function definition guide",
+      "fa": "راهنمای تعریف تابع در پایتون"
+    },
+    "top_sources": [
+      "ebook10565[www.takbook.com].pdf#p10",
+      "ebook10781[www.takbook.com].pdf#p18",
+      "ebook10565[www.takbook.com].pdf#p7",
+      "ebook10781[www.takbook.com].pdf#p19",
+      "fastapi_tutorial.pdf#p21",
+      "Mastering_FastAPI_with_Python.pdf#p136"
+    ]
+  },
+  {
+    "query": "پایتون چیست؟",
+    "lang": "fa",
+    "expected_file": "python",
+    "expected_page": null,
+    "hit": true,
+    "expanded": {
+      "en": "What is Python?",
+      "fa": "پایتون چیست؟"
+    },
+    "top_sources": [
+      "Mastering_FastAPI_with_Python.pdf#p136",
+      "fastapi_tutorial.pdf#p17",
+      "fastapi_tutorial.pdf#p21",
+      "fastapi_tutorial.pdf#p42",
+      "ebook10565[www.takbook.com].pdf#p12",
+      "ebook10565[www.takbook.com].pdf#p14"
+    ]
+  },
+  {
+    "query": "لیست در پایتون چیست؟",
+    "lang": "fa",
+    "expected_file": "python",
+    "expected_page": null,
+    "hit": true,
+    "expanded": {
+      "en": "What is a list in Python?",
+      "fa": "در پایتون، لیست چیست؟"
+    },
+    "top_sources": [
+      "fastapi_tutorial.pdf#p20",
+      "fastapi_tutorial.pdf#p21",
+      "fastapi_tutorial.pdf#p21",
+      "Mastering_FastAPI_with_Python.pdf#p136",
+      "ebook10565[www.takbook.com].pdf#p10",
+      "ebook10609[www.takbook.com].pdf#p4"
+    ]
+  },
+  {
+    "query": "چطور یک تابع در پایتون تعریف کنیم؟",
+    "lang": "fa",
+    "expected_file": "python",
+    "expected_page": null,
+    "hit": true,
+    "expanded": {
+      "en": "How do we define a function in Python?",
+      "fa": "چطور یک تابع در پایتون تعریف کنیم؟"
+    },
+    "top_sources": [
+      "fastapi_tutorial.pdf#p18",
+      "fastapi_tutorial.pdf#p26",
+      "Mastering_FastAPI_with_Python.pdf#p72",
+      "fastapi_tutorial.pdf#p96",
+      "fastapi_tutorial.pdf#p21",
+      "Mastering_FastAPI_with_Python.pdf#p136"
+    ]
+  }
+]
